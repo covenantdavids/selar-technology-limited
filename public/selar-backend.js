@@ -462,12 +462,22 @@ function hideTask2(){
 var cardsBox2=document.getElementById('cards');
 if(cardsBox2)new MutationObserver(hideTask2).observe(cardsBox2,{childList:true});
 setInterval(hideTask2,200);
+function hideTask3(){
+  var SHOW_PALMPAY=false;
+  var b=document.querySelector('#cards button[data-n="3"]');
+  var a=b&&b.closest('article');
+  if(!a)return;
+  if(SHOW_PALMPAY)a.classList.remove('tc-gone');else a.classList.add('tc-gone');
+}
+var cardsBoxP=document.getElementById('cards');
+if(cardsBoxP)new MutationObserver(hideTask3).observe(cardsBoxP,{childList:true});
+setInterval(hideTask3,200);
 /* ---------- Task 4: Download Email App ---------- */
 TASKN[4]='Register New OPay Account';
 var OPAYMSG={'Registered without the referral code':'You did not use our referral code when you registered your OPay account, so your reward could not be approved. Register a new OPay account with a new phone number, and enter the referral code while you register.','Screenshot shows an old OPay account':'Your screenshot shows an OPay account that was already registered. Register a brand new OPay account with a new phone number, enter the referral code, then submit again.'};
 POSTERS[4]='Timiyelin Santos';
 var OPAY_CODE='9122645672';
-function t4Open(){return !!OPAY_CODE&&(gs('stOK')||[]).indexOf(3)>-1;}
+function t4Open(){return !!OPAY_CODE&&(gs('stOK')||[]).indexOf(1)>-1;}
 function skin4(){
   var b=document.querySelector('#cards button[data-n="4"]');
   var a=b&&b.closest('article');if(!a||a.getAttribute('data-st'))return;
