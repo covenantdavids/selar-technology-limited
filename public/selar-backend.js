@@ -518,6 +518,7 @@ function mkTask4(){
    '<div class="opref"><h2>Important: use our referral code</h2><p>Enter this referral code when you register on OPay:</p>'+
    '<div class="oprow"><code id="opCode"></code><button type="button" class="rsvcopy" id="opCopy" aria-label="Copy referral code" title="Copy"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button><span class="opok" id="opOk" role="status" hidden>Copied</span></div>'+
    '<p class="opwarn">If you register without this code, your task will be rejected and you will not receive your &#8358;3,000 reward. The code can&rsquo;t be added after you sign up, so enter it while you register.</p></div>'+
+   '<div class="tkvid"><h2>WATCH HOW TO REGISTER</h2><div class="tkvidbox"><iframe src="https://www.youtube.com/embed/47-i0Zznovw?rel=0" title="Register New OPay Account tutorial" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>'+
    '<div class="tkgrid">'+
    '<div class="tkcard"><h2><span class="tki" aria-hidden="true">&#128203;</span>Instructions</h2><ol class="tksteps">'+
    '<li>Download the official OPay app from the Google Play Store or the App Store.</li>'+
